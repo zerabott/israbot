@@ -1,0 +1,15 @@
+entrypoint = "main.py"
+modules = ["python-3.11"]
+
+[env]
+PYTHON_LD_LIBRARY_PATH = "/nix/store/2q7l8hf1w0akvk8yggjmw5fzayi2lg3g-python3-3.11.8/lib"
+
+[nix]
+channel = "stable-24_05"
+
+[deployment]
+run = ["sh", "-c", "python main.py"]
+
+[[ports]]
+localPort = 8080
+externalPort = 80

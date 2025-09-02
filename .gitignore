@@ -1,0 +1,63 @@
+# Environment files
+.env
+.env.local
+.env.production
+.env.staging
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Log files
+*.log
+logs/
+
+# Backup files
+backups/
+deployment_backup.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Development and test files
+test_*.py
+*_test.py
+*_migration.py
+setup_*.py
+fix_*.py
+check_*.py
+debug_*.py
+verify_*.py
+prepare_*.py
+reset_*.py
+cleanup_for_deploy.py
+
+# Documentation (keep only essential)
+*.md
+!README.md
+!RENDER_DEPLOY_GUIDE.md
+
+# Temporary files
+temp/
+tmp/
+exports/
